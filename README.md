@@ -70,7 +70,7 @@ The underlying qualification records are retained privately.
 - Platform: Linux x86_64.
 - Technical qualification: PASS.
 - Private release candidate: QUALIFIED.
-- Public binary distribution: PENDING.
+- Public binary distribution: [AVAILABLE — v0.1.0](https://github.com/gcomneno/janus/releases/tag/v0.1.0).
 - Distribution model: proprietary freeware.
 
 The operational scope is offline lossless compression of
@@ -78,9 +78,24 @@ regular files. Real-time suitability, cross-distribution
 compatibility, crash durability and cryptographic authenticity
 are not established.
 
-This repository is a public research announcement.
-It contains neither the proprietary implementation nor
-the executable.
+This repository documents the JANUS research initiative.
+The proprietary implementation is not published.
+The qualified executable is available through GitHub Releases.
+
+## Download
+
+[JANUS8664 v0.1.0 — Linux x86_64](https://github.com/gcomneno/janus/releases/tag/v0.1.0)
+
+The binary distribution is freeware for personal, educational,
+research, professional and commercial use, subject to the
+accompanying terms and third-party licenses.
+
+Download the archive and SHA256SUMS, verify the checksum,
+extract the archive and consult its README.md.
+
+Public distribution began on December 25, 2026.
+Anonymous download and package integrity have been verified.
+Technical qualification is not independent legal certification.
 
 ## Research continuity
 
