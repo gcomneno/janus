@@ -90,6 +90,10 @@ qualified JANUS8664 architecture.
 Research is driven by evidence, not by the obligation
 to confirm an intuition.
 
+## Editorial reflection
+
+[HABEMUS JANUS — Quando un'intuizione diventa un prodotto](https://giadaware-portal.giancarlo-cicellyn.workers.dev/riflessioni/habemus-janus/) (Italian)
+
 ## Author
 
 Giancarlo Cicellyn Comneno — GiadaWare Research
