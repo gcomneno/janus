@@ -2,105 +2,67 @@
 
 **HABEMUS JANUS — December 25, 2026**
 
-JANUS8664 0.1.0 is the first technically qualified software
-implementation emerging from JANUS, an independent research
-initiative by GiadaWare.
+JANUS is an independent GiadaWare research initiative investigating
+reversible representations through duality, complementarity,
+symmetry and informational equivalence.
 
-## Research motivation
+## Current release — 0.2.0
 
-JANUS investigates reversible representations of information
-through duality, complementarity, symmetry and informational
-equivalence.
-
-Its foundational question is whether intrinsic reversible
-relationships can expose less redundant representations.
-
-## Architecture
-
-- Native C++20 implementation.
+- Official writing engine: JANUS-P OPT.
+- Native C++20 predictive arithmetic coding.
 - Reversible complementary context normalization.
-- 8-bit symbols and 6-bit contextual memory.
-- Independent 65,536-byte blocks.
-- Exact enumerative coding using GMP.
-- RAW fallback when compression is not beneficial.
-- Versioned .jan container format.
-- SHA-256 content integrity verification.
-- Independent Python reference implementation.
+- Deterministic RAW fallback.
+- Container format v2, with v1 read compatibility.
+- SHA-256 reconstructed-content verification.
+- Atomic publication without destination replacement.
+- Linux x86_64, proprietary freeware.
 
-## Qualification results
+## Technical qualification
 
-| Metric | Result |
+| Qualification | Result |
 |---|---:|
-| Native regression suites | 10/10 |
-| Python reference tests | 16/16 |
-| Permanent evidence files verified | 287/287 |
-| Independent corpus roundtrip cases | 36/36 |
-| JANUS byte-exact roundtrips | 9/9 |
-| Production executable | 122,888 bytes |
+| Historical v1 regression | 10/10 |
+| Candidate regression | 13/13 |
+| Complete musical file roundtrips | 2/2 |
+| Frozen P OPT payload identity | 2/2 |
+| Production build | PASS |
+| Binary package qualification | PASS |
 
 ### Musical DSD64 corpus
 
-Aggregate physical file size reduction across two distinct
-musical recordings:
+Two complete recordings, 440,997,452 original bytes.
 
 | Compressor | Size reduction |
 |---|---:|
-| JANUS8664 | 36.9154% |
-| WavPack Default | 35.9461% |
 | WavPack High | 46.5499% |
-| WavPack Very High | 46.5499% |
+| JANUS 0.2.0 | 41.5697% |
+| JANUS 0.1.0 | 36.9154% |
+| WavPack Default | 35.9461% |
 
-JANUS achieved a modest compression advantage over default
-WavPack on this specific corpus, but not over its high modes.
+JANUS 0.2.0 archives total 257,676,247 bytes, approximately
+7.38% smaller than JANUS 0.1.0 on these recordings.
 
-JANUS compression was approximately 340–354 times slower
-than default WavPack on these two recordings.
-
-The complete independent campaign used three distinct files,
-including one synthetic sample, with three repetitions per
-compressor configuration.
-
-These results do not establish universal superiority.
-The underlying qualification records are retained privately.
-
-## Release status
-
-- Version: 0.1.0.
-- Container format: 1.
-- Platform: Linux x86_64.
-- Technical qualification: PASS.
-- Private release candidate: QUALIFIED.
-- Public binary distribution: [AVAILABLE — v0.1.0](https://github.com/gcomneno/janus/releases/tag/v0.1.0).
-- Distribution model: proprietary freeware.
-
-The operational scope is offline lossless compression of
-regular files. Real-time suitability, cross-distribution
-compatibility, crash durability and cryptographic authenticity
-are not established.
-
-This repository documents the JANUS research initiative.
-The proprietary implementation is not published.
-The qualified executable is available through GitHub Releases.
+These limited, historical comparisons do not establish universal
+compression superiority or runtime competitiveness.
 
 ## Download
 
-[JANUS8664 v0.1.0 — Linux x86_64](https://github.com/gcomneno/janus/releases/tag/v0.1.0)
+[Latest release — JANUS v0.2.0 for Linux x86_64](https://github.com/gcomneno/janus/releases/tag/v0.2.0)
 
-The binary distribution is freeware for personal, educational,
-research, professional and commercial use, subject to the
-accompanying terms and third-party licenses.
+[Historical release — JANUS8664 v0.1.0](https://github.com/gcomneno/janus/releases/tag/v0.1.0)
 
-Download the archive and SHA256SUMS, verify the checksum,
+Download the binary archive and SHA256SUMS, verify the checksum,
 extract the archive and consult its README.md.
 
-Public distribution began on December 25, 2026.
-Anonymous download and package integrity have been verified.
-Technical qualification is not independent legal certification.
+The distribution is freeware for personal, educational, research,
+professional and commercial use, subject to the accompanying terms
+and third-party licenses. The proprietary implementation is not published.
+
+Real-time suitability, cross-distribution compatibility, crash durability
+and cryptographic authenticity are not established. Technical qualification
+is not independent legal certification.
 
 ## Research continuity
-
-Further research will proceed independently of the
-qualified JANUS8664 architecture.
 
 Research is driven by evidence, not by the obligation
 to confirm an intuition.
